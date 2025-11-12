@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+.DS_Store
+.vscode/
+db.sqlite3
+requirements.txt
+README.md
+logs/
+migrations/
